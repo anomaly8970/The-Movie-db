@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль пользователя — TMDB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="user.css">
+</head>
+<body>
+
+    <!-- MAIN HEADER -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="header-left">
+                <a href="index.html" class="tmdb-logo" aria-label="TMDB Главная">
+                    <span class="tmdb-logo-text">TMDB</span>
+                    <span class="tmdb-logo-pill"></span>
+                </a>
+
+                <nav class="main-nav" aria-label="Основная навигация">
+                    <a href="browse.html?type=movie">Фильмы</a>
+                    <a href="browse.html?type=tv">Сериалы</a>
+                    <a href="people.html">Люди</a>
+                    <a href="browse.html?type=movie&category=top_rated">Awards</a>
+                    <a href="index.html#leaderboard-section">Ещё</a>
+                </nav>
+            </div>
+
+            <div class="header-right">
+                <button class="icon-btn" title="Добавить" aria-label="Добавить">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 11h-6V5h-2v6H5v2h6v6h2v-6h6z"/>
+                    </svg>
+                </button>
+                <button class="lang-badge" id="lang-toggle" title="Язык интерфейса">RU</button>
+                <a href="index.html" class="avatar-btn" title="На главную">I</a>
+                <a href="index.html" class="icon-btn search-toggle-btn" title="Поиск" aria-label="Поиск">
+                    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round">
+                        <circle cx="10.5" cy="10.5" r="6.5"/>
+                        <line x1="15.5" y1="15.5" x2="21" y2="21"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="user-container">
+        <div class="user-loading">Загрузка профиля...</div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="tmdb-stacked-logo">
+                    <span>THE</span>
+                    <span>MOVIE</span>
+                    <span>DB</span>
+                </div>
+                <a href="index.html#leaderboard-section" class="footer-join-btn">К доске почёта</a>
+            </div>
+            <div class="footer-col">
+                <h3>ГЛАВНОЕ</h3>
+                <a href="index.html#trending-section">В тренде</a>
+                <a href="index.html#trailers-section">Последние трейлеры</a>
+                <a href="index.html#popular-section">Популярное</a>
+            </div>
+            <div class="footer-col">
+                <h3>УЧАСТВУЙТЕ</h3>
+                <a href="index.html#leaderboard-section">Доска почёта</a>
+                <a href="index.html">Добавить фильм</a>
+            </div>
+            <div class="footer-col">
+                <h3>СООБЩЕСТВО</h3>
+                <a href="index.html">Руководства</a>
+                <a href="index.html">Обсуждения</a>
+            </div>
+            <div class="footer-col">
+                <h3>О ПРАВЕ</h3>
+                <a href="index.html">Условия использования</a>
+                <a href="index.html">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" hidden></div>
+
+    <script src="user.js"></script>
+</body>
+</html>

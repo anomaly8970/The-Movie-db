@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Популярные люди — TMDB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="people.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-inner">
+            <div class="header-left">
+                <a href="index.html" class="tmdb-logo" aria-label="TMDB Главная">
+                    <span class="tmdb-logo-text">TMDB</span>
+                    <span class="tmdb-logo-pill"></span>
+                </a>
+
+                <nav class="main-nav" aria-label="Основная навигация">
+                    <a href="browse.html?type=movie">Фильмы</a>
+                    <a href="browse.html?type=tv">Сериалы</a>
+                    <a href="people.html" class="nav-active">Люди</a>
+                    <a href="browse.html?type=movie&category=top_rated">Awards</a>
+                    <a href="index.html#leaderboard-section">Ещё</a>
+                </nav>
+            </div>
+
+            <div class="header-right">
+                <button class="icon-btn" title="Добавить" aria-label="Добавить">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 11h-6V5h-2v6H5v2h6v6h2v-6h6z"/>
+                    </svg>
+                </button>
+                <button class="lang-badge" id="lang-toggle" title="Язык данных">RU</button>
+                <a href="index.html#leaderboard-section" class="avatar-btn" title="Доска почёта">I</a>
+                <a href="index.html" class="icon-btn search-toggle-btn" title="Поиск" aria-label="Поиск">
+                    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round">
+                        <circle cx="10.5" cy="10.5" r="6.5"/>
+                        <line x1="15.5" y1="15.5" x2="21" y2="21"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="people-page">
+        <div class="people-header">
+            <h1 id="people-heading">Популярные люди <span class="heading-chevron">▾</span></h1>
+        </div>
+
+        <div class="people-grid" id="people-grid">
+            <div class="people-loading">Загрузка популярных актёров...</div>
+        </div>
+
+        <div class="load-more-wrap">
+            <button type="button" class="load-more-btn" id="load-more-btn">Загрузить ещё</button>
+        </div>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="tmdb-stacked-logo">
+                    <span>THE</span>
+                    <span>MOVIE</span>
+                    <span>DB</span>
+                </div>
+                <a href="index.html" class="footer-join-btn">На главную</a>
+            </div>
+            <div class="footer-col">
+                <h3>ГЛАВНОЕ</h3>
+                <a href="browse.html?type=movie">Фильмы</a>
+                <a href="browse.html?type=tv">Сериалы</a>
+                <a href="people.html">Люди</a>
+            </div>
+            <div class="footer-col">
+                <h3>УЧАСТВУЙТЕ</h3>
+                <a href="index.html#leaderboard-section">Доска почёта</a>
+                <a href="browse.html?type=movie&category=top_rated">Топ фильмов</a>
+            </div>
+            <div class="footer-col">
+                <h3>СООБЩЕСТВО</h3>
+                <a href="index.html">Руководства</a>
+                <a href="index.html">Обсуждения</a>
+            </div>
+            <div class="footer-col">
+                <h3>О ПРАВЕ</h3>
+                <a href="index.html">Условия использования</a>
+                <a href="index.html">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="people.js"></script>
+</body>
+</html>

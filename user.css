@@ -1,0 +1,543 @@
+.user-loading {
+    text-align: center;
+    padding: 120px 20px;
+    color: var(--text-secondary);
+    font-size: 16px;
+}
+
+/* ==================== PROFILE HERO ==================== */
+.user-hero {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #0d2b2e;
+}
+
+.user-hero-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center 25%;
+    filter: saturate(0.85) brightness(0.45);
+    transform: scale(1.03);
+    z-index: 0;
+}
+
+.user-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(8, 34, 42, 0.94) 0%,
+        rgba(14, 48, 52, 0.78) 45%,
+        rgba(10, 38, 44, 0.9) 100%
+    );
+    z-index: 1;
+}
+
+.user-hero-inner {
+    position: relative;
+    z-index: 2;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 36px 40px 32px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.user-avatar-lg {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 56px;
+    font-weight: 700;
+    color: #fff;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    border: 3px solid rgba(255, 255, 255, 0.14);
+}
+
+.user-avatar-lg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.user-hero-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.user-name-row {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.user-name-row h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.1;
+}
+
+.user-member-since {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.72);
+    font-weight: 400;
+}
+
+/* Score rings row */
+.user-scores-row {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.user-score-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-score-ring {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.user-score-ring::before {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    border-radius: 50%;
+    background: #081c22;
+}
+
+.user-score-val {
+    position: relative;
+    z-index: 1;
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.user-score-val sup {
+    font-size: 8.5px;
+}
+
+.user-score-label {
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.user-score-divider {
+    width: 1px;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Badges strip */
+.user-badges-row {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.badge-chip {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #fff;
+    border: 1.5px solid rgba(255, 255, 255, 0.75);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.badge-more {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.85);
+    margin-left: 6px;
+}
+
+.user-bio-line {
+    font-size: 14.5px;
+    color: rgba(255, 255, 255, 0.88);
+    max-width: 760px;
+}
+
+/* ==================== SUB NAV ==================== */
+.user-subnav {
+    width: 100%;
+    height: 46px;
+    background: #081523;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.user-subnav-inner {
+    max-width: var(--container-max);
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+}
+
+.user-subnav-link {
+    font-size: 14.5px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.86);
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 100%;
+    border-bottom: 3px solid transparent;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.user-subnav-link:hover,
+.user-subnav-link.active {
+    color: #fff;
+    border-bottom-color: var(--accent-cyan);
+}
+
+/* ==================== STATS SECTION ==================== */
+.user-body {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 32px 40px 56px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr 0.65fr 1.35fr 1.3fr;
+    gap: 28px;
+    align-items: start;
+    margin-bottom: 42px;
+}
+
+.stat-block h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.stat-big {
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--accent-cyan);
+    line-height: 1.05;
+    font-variant-numeric: tabular-nums;
+}
+
+.stat-big .stat-denom {
+    font-size: 20px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+/* Rating Overview 1-10 Histogram */
+.rating-hist {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 2px;
+    align-items: end;
+    height: 44px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    padding-bottom: 2px;
+    margin-top: 6px;
+}
+
+.hist-bar {
+    width: 100%;
+    background: #0177d2;
+    border-radius: 2px 2px 0 0;
+    min-height: 3px;
+    transition: background 0.15s ease;
+}
+
+.hist-bar:hover {
+    background: var(--accent-cyan);
+}
+
+.rating-hist-labels {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 2px;
+    margin-top: 4px;
+    text-align: center;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+/* Most Watched Genres Donut */
+.genres-donut-wrap {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 4px;
+}
+
+.genres-donut {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.genres-donut::before {
+    content: "";
+    position: absolute;
+    inset: 19px;
+    border-radius: 50%;
+    background: var(--bg-main);
+}
+
+.genres-legend {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 4px 16px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.genre-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.genre-swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    display: inline-block;
+}
+
+/* ==================== RECENT ACTIVITY ==================== */
+.activity-section {
+    margin-bottom: 42px;
+}
+
+.activity-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.activity-header h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.view-more-link {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--accent-cyan);
+    cursor: pointer;
+}
+
+.view-more-link:hover {
+    text-decoration: underline;
+}
+
+.activity-scroller {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 14px;
+}
+
+.activity-scroller::-webkit-scrollbar {
+    height: 7px;
+}
+
+.activity-scroller::-webkit-scrollbar-thumb {
+    background: rgba(142, 160, 178, 0.45);
+    border-radius: 999px;
+}
+
+.activity-card {
+    flex: 0 0 245px;
+    width: 245px;
+    height: 146px;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    background: #1b2a38;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.activity-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent-cyan);
+}
+
+.activity-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.activity-placeholder-icon {
+    color: rgba(255, 255, 255, 0.14);
+}
+
+.activity-card-footer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 20px 12px 9px;
+    background: linear-gradient(180deg, transparent 0%, rgba(7, 16, 26, 0.92) 55%, rgba(7, 16, 26, 0.98) 100%);
+}
+
+.activity-card-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #fff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 2px;
+}
+
+.activity-card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+/* ==================== 30 DAY ACTIVITY ==================== */
+.activity-tabs {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.activity-tab {
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 2px 0;
+}
+
+.activity-tab.active,
+.activity-tab:hover {
+    color: var(--accent-cyan);
+}
+
+.thirty-day-chart {
+    height: 110px;
+    display: grid;
+    grid-template-columns: repeat(30, 1fr);
+    gap: 4px;
+    align-items: end;
+    background: #0f1f30;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 16px 14px 12px;
+}
+
+.day-bar {
+    width: 100%;
+    background: linear-gradient(180deg, #01b4e4 0%, #0177d2 100%);
+    border-radius: 3px 3px 0 0;
+    min-height: 4px;
+    opacity: 0.9;
+    transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.day-bar:hover {
+    opacity: 1;
+    background: linear-gradient(180deg, #c0fecf 0%, #1ed5a9 100%);
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 1080px) {
+    .stats-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 780px) {
+    .user-hero-inner,
+    .user-body,
+    .user-subnav-inner {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .user-hero-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .user-avatar-lg {
+        width: 112px;
+        height: 112px;
+        font-size: 42px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .stat-big {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 480px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .thirty-day-chart {
+        gap: 2px;
+    }
+}
